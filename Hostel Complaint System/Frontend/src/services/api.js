@@ -2,7 +2,7 @@ import axios from "axios";
 import { getToken, clearAuth } from "../utils/auth";
 
 const API = axios.create({
-  baseURL: "http://localhost:5000",
+  baseURL: "https://hcs-2.onrender.com",
 });
 
 // Attach the JWT (if we have one) to every outgoing request
